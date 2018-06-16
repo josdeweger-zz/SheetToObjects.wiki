@@ -1,3 +1,4 @@
+# Getting started
 This is the documentation for the SheetToObjects library. Not interested in the in depth docs? See an example below to get you started:
 
 1. Create a configuration, mapping each column to a property on your model/POCO:
