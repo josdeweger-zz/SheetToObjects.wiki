@@ -2,7 +2,7 @@
 A simple library which aims to provide developers with an easy solution to map sheets (Google Sheets, Microsoft Excel, csv) to a model/POCO. 
 
 ## Getting started
-[https://github.com/josdeweger/SheetToObjects/wiki/1.-Getting-started](Click here)
+[Click here](https://github.com/josdeweger/SheetToObjects/wiki/1.-Getting-started)
 
 ## How does it work?
 The overall idea is to create a `SheetMapper` which can be configured HOW to map each row in a sheet to a model. Currently the following sheet types are supported:
